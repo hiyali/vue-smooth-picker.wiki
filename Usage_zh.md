@@ -177,7 +177,7 @@ Vue.use(SmoothPicker)
 | `data`                     | `Array`    | []            | 初始数据                          |
 | `data[i].currentIndex`     | `Number`   | 0             | 排值的默认索引                     |
 | `data[i].flex`             | `Number`   | 1             | 排区域在整个组件宽度种的权重 `1..12` |
-| `data[i].list`             | `Array`    | -             | 排的值数组。                       |
+| `data[i].list`             | `Array`    | -             | 排的值数组                         |
 | `data[i].list[j]`          | `String` or `Object` | -   | 排的某个值，如果是对象可以用 `value` 键名 |
 | `data[i].onClick`          | `Function` | -             | 排的中间层被按下时的回调, 传两参数, 分别是 排索引 `gIndex` 和 排值索引 `iIndex` |
 | `data[i].textAlign`        | `String`   | -             | 在排内靠 左边 `left`、中间 `center` 或者 右边 `right` |
@@ -187,7 +187,7 @@ Vue.use(SmoothPicker)
 
 ## 实例方法
 
-| 名                         | 类型        | 解释。                           |
+| 名                         | 类型        | 解释                             |
 | :------------------------- | :--------- | :------------------------------- |
 | `setGroupData`             | `Function` | 动态设置某排的数据 `(gIndex, gData)`, 例如：`list`、`currentIndex` 等。 (见属性 `data[i]`) |
 | `getCurrentIndexList`      | `Function` | 返回一数组 `Array` 类型的所有排的索引数组 (包括分割排 `divider` 的排索引，分割排默认排索引为 `0`) |
