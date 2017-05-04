@@ -169,39 +169,33 @@ Vue.use(SmoothPicker)
 </script>
 ```
 
-props
+## 属性
 
-name	type	default	explain
-change	Function	(gIndex, iIndex) => {}	Callback after data current index changed, pass two arguments, group index gIndex and item index iIndex
-data	Array	[]	SmoothPicker initial data
-data[i].currentIndex	Number	0	Current index of this group's list
-data[i].flex	Number	1	Group weights in parent width 1..12
-data[i].list	Array	-	List of the group
-data[i].list[j]	String or Object	-	Item in the list of group, use value key when it is a object item
-data[i].onClick	Function	-	Click event on the middle layer of this group, pass two arguments, this group index gIndex and selected index iIndex of this group
-data[i].textAlign	String	-	left center or right in item block
-data[i].className	String	-	Your custom class name for this group
-data[i].divider	Boolean	false	If it is true, then onClick list currentIndex will be not used
-data[i].text	String	-	Just used when divider is true
-Instance methods
+| 名                         | 类型       |  默认值        | 解释                             |
+| :------------------------- | :--------- | :------------ | :------------------------------- |
+| `change`                   | `Function` | (gIndex, iIndex) => {} | 数据变更厚的回调，传两参数，分别是 排索引 `gIndex` 和 排值索引 `iIndex` |
+| `data`                     | `Array`    | []            | 初始数据                          |
+| `data[i].currentIndex`     | `Number`   | 0             | 排值的默认索引                     |
+| `data[i].flex`             | `Number`   | 1             | 排区域在整个组件宽度种的权重 `1..12` |
+| `data[i].list`             | `Array`    | -             | 排的值数组。                       |
+| `data[i].list[j]`          | `String` or `Object` | -   | 排的某个值，如果是对象可以用 `value` 键名 |
+| `data[i].onClick`          | `Function` | -             | 排的中间层被按下时的回调, 传两参数, 分别是 排索引 `gIndex` 和 排值索引 `iIndex` |
+| `data[i].textAlign`        | `String`   | -             | 在排内靠 左边 `left`、中间 `center` 或者 右边 `right` |
+| `data[i].className`        | `String`   | -             | 排的自定义 css 类名                |
+| `data[i].divider`          | `Boolean`  | false         | 如果是它的值为 `true`，那么它就是分割排，并且它的 `onClick` `list` `currentIndex` 将不管用 |
+| `data[i].text`             | `String`   | -             | 只能在 `divider` 为 `true` 是使用 |
 
-name	type	explain
-setGroupData	Function	Dynamically set a group data with two arguments (gIndex, gData), group index and group data (see props data[i])
-getCurrentIndexList	Function	Return a Array of the groups current index list (has divider current index, and it is default to 0)
-Development
+## 实例方法
 
-npm run dev # development
-npm run build # build
-npm run example # example files
-Any problem?
+| 名                         | 类型        | 解释。                           |
+| :------------------------- | :--------- | :------------------------------- |
+| `setGroupData`             | `Function` | 动态设置某排的数据 `(gIndex, gData)`, 例如：`list`、`currentIndex` 等。 (见属性 `data[i]`) |
+| `getCurrentIndexList`      | `Function` | 返回一数组 `Array` 类型的所有排的索引数组 (包括分割排 `divider` 的排索引，分割排默认排索引为 `0`) |
 
-Please let me know.
-Open a new issue for this repo
-Send a Email to: hiyali920@gmail.com
-Donate
+## 开发
 
-🌚 A github star ⍟
-
-License
-
-MIT
+```shell
+npm run dev # 开发
+npm run build # 生产
+npm run example # 编辑示例
+```
