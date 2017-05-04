@@ -28,7 +28,7 @@ Vue.use(SmoothPicker)
 </template>
 ```
 
-## 传入的数据
+## 传入数据
 
 ```javascript
   ...
