@@ -1,4 +1,5 @@
 ## 安装
+
 npm
 ```shell
 npm i -S vue-smooth-picker
@@ -7,13 +8,17 @@ npm i -S vue-smooth-picker
 ```shell
 yarn add vue-smooth-picker
 ```
+
 ## 引入
+
 ```javascript
 import 'vue-smooth-picker/dist/css/style.css'
 import SmoothPicker from 'vue-smooth-picker'
 Vue.use(SmoothPicker)
 ```
+
 ## 使用
+
 在你的 Vue 模板里
 ```javascript
 <template>
@@ -22,7 +27,9 @@ Vue.use(SmoothPicker)
   ...
 </template>
 ```
+
 ## 传入的数据
+
 ```javascript
   ...
     data () {
@@ -60,7 +67,9 @@ Vue.use(SmoothPicker)
     },
   ...
 ```
+
 ## 监听数据变更
+
 ```javascript
   ...
     methods: {
@@ -70,7 +79,32 @@ Vue.use(SmoothPicker)
     }
   ...
 ```
+
+## 属性
+
+| 名                         | 类型       |  默认值        | 解释                             |
+| :------------------------- | :--------- | :------------ | :------------------------------- |
+| `change`                   | `Function` | (gIndex, iIndex) => {} | 数据变更厚的回调，传两参数，分别是 排索引 `gIndex` 和 排值索引 `iIndex` |
+| `data`                     | `Array`    | []            | 初始数据                          |
+| `data[i].currentIndex`     | `Number`   | 0             | 排值的默认索引                     |
+| `data[i].flex`             | `Number`   | 1             | 排区域在整个组件宽度种的权重 `1..12` |
+| `data[i].list`             | `Array`    | -             | 排的值数组                         |
+| `data[i].list[j]`          | `String` or `Object` | -   | 排的某个值，如果是对象可以用 `value` 键名 |
+| `data[i].onClick`          | `Function` | -             | 排的中间层被按下时的回调, 传两参数, 分别是 排索引 `gIndex` 和 排值索引 `iIndex` |
+| `data[i].textAlign`        | `String`   | -             | 在排内靠 左边 `left`、中间 `center` 或者 右边 `right` |
+| `data[i].className`        | `String`   | -             | 排的自定义 css 类名                |
+| `data[i].divider`          | `Boolean`  | false         | 如果是它的值为 `true`，那么它就是分割排，并且它的 `onClick` `list` `currentIndex` 将不管用 |
+| `data[i].text`             | `String`   | -             | 只能在 `divider` 为 `true` 是使用 |
+
+## 实例方法
+
+| 名                         | 类型        | 解释                             |
+| :------------------------- | :--------- | :------------------------------- |
+| `setGroupData`             | `Function` | 动态设置某排的数据 `(gIndex, gData)`, 例如：`list`、`currentIndex` 等。 (见属性 `data[i]`) |
+| `getCurrentIndexList`      | `Function` | 返回一数组 `Array` 类型的所有排的索引数组 (包括分割排 `divider` 的排索引，分割排默认排索引为 `0`) |
+
 ## 在 Vue Component 中使用
+
 ```javascript
 <template>
   <div class="example-page">
@@ -168,29 +202,6 @@ Vue.use(SmoothPicker)
   }
 </script>
 ```
-
-## 属性
-
-| 名                         | 类型       |  默认值        | 解释                             |
-| :------------------------- | :--------- | :------------ | :------------------------------- |
-| `change`                   | `Function` | (gIndex, iIndex) => {} | 数据变更厚的回调，传两参数，分别是 排索引 `gIndex` 和 排值索引 `iIndex` |
-| `data`                     | `Array`    | []            | 初始数据                          |
-| `data[i].currentIndex`     | `Number`   | 0             | 排值的默认索引                     |
-| `data[i].flex`             | `Number`   | 1             | 排区域在整个组件宽度种的权重 `1..12` |
-| `data[i].list`             | `Array`    | -             | 排的值数组                         |
-| `data[i].list[j]`          | `String` or `Object` | -   | 排的某个值，如果是对象可以用 `value` 键名 |
-| `data[i].onClick`          | `Function` | -             | 排的中间层被按下时的回调, 传两参数, 分别是 排索引 `gIndex` 和 排值索引 `iIndex` |
-| `data[i].textAlign`        | `String`   | -             | 在排内靠 左边 `left`、中间 `center` 或者 右边 `right` |
-| `data[i].className`        | `String`   | -             | 排的自定义 css 类名                |
-| `data[i].divider`          | `Boolean`  | false         | 如果是它的值为 `true`，那么它就是分割排，并且它的 `onClick` `list` `currentIndex` 将不管用 |
-| `data[i].text`             | `String`   | -             | 只能在 `divider` 为 `true` 是使用 |
-
-## 实例方法
-
-| 名                         | 类型        | 解释                             |
-| :------------------------- | :--------- | :------------------------------- |
-| `setGroupData`             | `Function` | 动态设置某排的数据 `(gIndex, gData)`, 例如：`list`、`currentIndex` 等。 (见属性 `data[i]`) |
-| `getCurrentIndexList`      | `Function` | 返回一数组 `Array` 类型的所有排的索引数组 (包括分割排 `divider` 的排索引，分割排默认排索引为 `0`) |
 
 ## 开发
 
