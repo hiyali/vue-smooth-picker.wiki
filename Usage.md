@@ -1,19 +1,25 @@
 ## Install
 
+npm
 ```shell
 npm i -S vue-smooth-picker
 ```
+or yarn
+```shell
+yarn add vue-smooth-picker
+```
 
-## Usage
+## Import
 
 ```javascript
-// import and use
 import 'vue-smooth-picker/dist/css/style.css'
 import SmoothPicker from 'vue-smooth-picker'
 Vue.use(SmoothPicker)
+```
 
-...
-// in your template
+## Use in template
+
+```javascript
 <smooth-picker ref="smoothPicker" :data="data" :change="change" />
 ```
 
@@ -41,6 +47,7 @@ Vue.use(SmoothPicker)
 | `getCurrentIndexList`      | `Function` | Return a `Array` of the groups current index list (has divider current index, and it is default to `0`) |
 
 ## Use in Vue comonent
+
 ```javascript
 <template>
   <div class="example-page">
