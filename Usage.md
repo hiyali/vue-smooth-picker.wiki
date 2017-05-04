@@ -20,7 +20,11 @@ Vue.use(SmoothPicker)
 ## Use in template
 
 ```javascript
-<smooth-picker ref="smoothPicker" :data="data" :change="change" />
+<template>
+  ...
+    <smooth-picker ref="smoothPicker" :data="data" :change="change" />
+  ...
+</template>
 ```
 
 ## props
