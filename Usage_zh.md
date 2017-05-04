@@ -1,3 +1,5 @@
+# 中文使用文档
+
 ## 安装
 
 npm
@@ -210,3 +212,9 @@ npm run dev # 开发
 npm run build # 生产
 npm run example # 编辑示例
 ```
+
+## 遇到问题了？
+
+> 请让我知道
+* [打开一个新的 issue](https://github.com/hiyali/vue-smooth-picker/issues)
+* [给我发邮件：Salam.14@163.com](mailto:Salam.14@163.com)
