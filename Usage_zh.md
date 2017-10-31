@@ -210,7 +210,6 @@ Vue.use(SmoothPicker)
 ```shell
 npm run dev # 开发
 npm run build # 生产
-npm run example # 编辑示例
 ```
 
 ## 遇到问题了？
