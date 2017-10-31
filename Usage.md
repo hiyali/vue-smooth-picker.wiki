@@ -156,5 +156,4 @@ Vue.use(SmoothPicker)
 ```shell
 npm run dev # development
 npm run build # build
-npm run example # example files
 ```
