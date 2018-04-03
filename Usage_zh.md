@@ -104,6 +104,7 @@ Vue.use(SmoothPicker)
 | :------------------------- | :--------- | :------------------------------- |
 | `setGroupData`             | `Function` | 动态设置某排的数据 `(gIndex, gData)`, 例如：`list`、`currentIndex` 等。 (见属性 `data[i]`) |
 | `getCurrentIndexList`      | `Function` | 返回一数组 `Array` 类型的所有排的索引数组 (包括分割排 `divider` 的排索引，分割排默认排索引为 `0`) |
+| `getGroupsRectList`        | `Function` | 这个方法会重新收集触摸作用区域的信息，如果页面picker组件初始化的时候它的dom是不可见的状态，你可以在它可见时重新使用此方法来正常使用本组件。 |
 
 ## 在 Vue Component 中使用
 
