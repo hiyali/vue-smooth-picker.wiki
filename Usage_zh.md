@@ -86,7 +86,7 @@ Vue.use(SmoothPicker)
 
 | 名                         | 类型       |  默认值        | 解释                             |
 | :------------------------- | :--------- | :------------ | :------------------------------- |
-| `change`                   | `Function` | (gIndex, iIndex) => {} | 数据变更厚的回调，传两参数，分别是 排索引 `gIndex` 和 排值索引 `iIndex` |
+| `change`                   | `Function` | (gIndex, iIndex) => {} | 数据变更后的回调，传两参数，分别是 排索引 `gIndex` 和 排值索引 `iIndex` |
 | `data`                     | `Array`    | []            | 初始数据                          |
 | `data[i].currentIndex`     | `Number`   | 0             | 排值的默认索引                     |
 | `data[i].flex`             | `Number`   | 1             | 排区域在整个组件宽度种的权重 `1..12` |
