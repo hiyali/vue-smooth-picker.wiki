@@ -50,7 +50,7 @@ Vue.use(SmoothPicker)
 | `setGroupData`             | `Function` | Dynamically set a group data with two arguments `(gIndex, gData)`, group index and group data (see props `data[i]`) |
 | `getCurrentIndexList`      | `Function` | Return a `Array` of the groups current index list (has divider current index, and it is default to `0`) |
 
-## Use in Vue comonent
+## Use in Vue component
 
 ```javascript
 <template>
